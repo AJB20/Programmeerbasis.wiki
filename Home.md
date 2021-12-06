@@ -18,7 +18,6 @@ Twitter
 GitHub
 If you spot a bug, then please raise an issue in the GitHub repository of the component in question. Likewise if you have developed a cool new feature or an improvement, please open a pull request, we'll be glad to integrate it!
 
-If you want to brainstorm a potential new feature, then Discourse is the best place to start.
 Email
 urgent (1-48 hours) : jbb19@protonmail.com
 normal (24-48 hours) : 97062543@st.deltion.nl
